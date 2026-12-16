@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default desktop and mobile capability for ListenTalk",
+  "windows": ["main"],
+  "permissions": [
+    "core:default"
+  ]
+}

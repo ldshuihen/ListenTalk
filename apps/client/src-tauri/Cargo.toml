@@ -1,0 +1,23 @@
+[package]
+name = "listentalk-client"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "listentalk_client_lib"
+# Windows MinGW 桌面端默认使用 rlib（规避 GNU ld PE DLL 65535 导出符号上限）；
+# 双击 build-android.bat 打包安卓 APK 时会自动临时切换为 ["staticlib", "cdylib", "rlib"] 并在出包后自动还原
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+listentalk-core = { path = "../../../crates/listentalk-core" }
+tauri = { version = "2", features = [] }
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+anyhow.workspace = true
+rusqlite.workspace = true

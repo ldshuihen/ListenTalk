@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+target/
+dist/
+dist-ssr/
+
+# Local databases & env
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+tts_cache/
+.env
+.env.local
+.env.*.local
+
+# Tauri & IDE
+apps/client/src-tauri/gen/
+*.keystore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

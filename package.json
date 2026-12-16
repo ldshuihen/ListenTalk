@@ -1,0 +1,14 @@
+{
+  "name": "listentalk-monorepo",
+  "private": true,
+  "packageManager": "pnpm@9.15.3",
+  "scripts": {
+    "dev:client": "pnpm --filter @listentalk/client dev",
+    "tauri:dev": "pnpm --filter @listentalk/client tauri dev",
+    "tauri:build": "pnpm --filter @listentalk/client tauri build",
+    "build:client": "pnpm --filter @listentalk/client build",
+    "typecheck": "pnpm -r typecheck",
+    "dev:server": "cargo run -p listentalk-server",
+    "test:rust": "cargo test --workspace --exclude listentalk-client"
+  }
+}
